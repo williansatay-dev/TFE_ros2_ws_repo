@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>ai_right_node</name>
+  <version>0.0.0</version>
+  <description>AI node using YOLOv8 (best.pt) to detect plants from camera</description>
+
+  <maintainer email="willians3004@hotmail.com">willians</maintainer>
+  <license>Apache 2.0</license>
+
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>cv_bridge</depend>
+
+  <exec_depend>opencv-python-headless</exec_depend>
+  <exec_depend>numpy</exec_depend>
+  <exec_depend>ultralytics</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
